@@ -11,3 +11,5 @@ sentence-transformers
 rank-bm25
 pypdf
 python-dotenv
+groq
+pillow
