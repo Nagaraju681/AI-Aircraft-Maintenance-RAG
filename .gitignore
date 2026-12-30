@@ -1,0 +1,12 @@
+venv/
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+data/rendered_pages/
+data/aircraft_images/
+data/aircraft_images_fixed/
+data/diagram_review/
+data/diagram_review_fixed/
+app_backup_before_diagrams.py
