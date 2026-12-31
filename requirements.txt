@@ -13,3 +13,4 @@ pypdf
 python-dotenv
 groq
 pillow
+ddgs
