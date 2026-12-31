@@ -245,7 +245,7 @@ def answer_with_images(question, context, selected_images):
         model=VISION_MODEL,
         messages=[{"role": "user", "content": content}],
         temperature=0,
-        max_completion_tokens=2048,
+        max_completion_tokens=800,
     )
     return result.choices[0].message.content
 
